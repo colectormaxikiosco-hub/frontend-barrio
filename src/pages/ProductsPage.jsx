@@ -352,7 +352,8 @@ const ProductsPage = () => {
 
             {uploadStatus === "error" && (
               <Alert severity="error" sx={{ mt: 2 }}>
-                Hubo un problema al procesar el archivo. Por favor, verifique el formato e intente nuevamente.
+                {uploadMessage ||
+                  "Hubo un problema al procesar el archivo. Por favor, verifique el formato e intente nuevamente."}
               </Alert>
             )}
           </Box>
